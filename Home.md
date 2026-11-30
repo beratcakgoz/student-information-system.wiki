@@ -16,6 +16,6 @@ Weekly reports will cover completed tasks, problems encountered during developme
 
 ## Project Links
 
-- [[GitHub Repository](https://github.com/beratcakgoz/student-information-system)](https://github.com/beratcakgoz/student-information-system)
-- [[Project Board](https://github.com/users/beratcakgoz/projects/1)](https://github.com/users/beratcakgoz/projects/1)
-- [[Milestones](https://github.com/beratcakgoz/student-information-system/milestones)](https://github.com/beratcakgoz/student-information-system/milestones)
+- [GitHub Repository](https://github.com/beratcakgoz/student-information-system)
+- [Project Board](https://github.com/users/beratcakgoz/projects/1)
+- [Milestones](https://github.com/beratcakgoz/student-information-system/milestones)
