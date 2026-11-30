@@ -12,7 +12,9 @@ The project is a command-line student information system developed using C++ and
 
 ## Weekly Progress Reports
 
-Weekly reports will cover completed tasks, problems encountered during development and plans for the following week.
+- [Week 1 - Progress Report](Week-1---Progress-Report)
+- Week 2 - Not completed yet
+- Week 3 - Not completed yet
 
 ## Project Links
 
