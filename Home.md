@@ -13,7 +13,7 @@ The project is a command-line student information system developed using C++ and
 ## Weekly Progress Reports
 
 - [Week 1 - Progress Report](https://github.com/beratcakgoz/student-information-system/wiki/Week-1-%E2%80%90-Progress-Report)
-- Week 2 - Not completed yet
+- [Week 2 - Progress Report](https://github.com/beratcakgoz/student-information-system/wiki/Week-2-Progress-Report)
 - Week 3 - Not completed yet
 
 ## Project Links
