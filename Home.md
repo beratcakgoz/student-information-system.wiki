@@ -21,3 +21,15 @@ The project is a command-line student information system developed using C++ and
 - [GitHub Repository](https://github.com/beratcakgoz/student-information-system)
 - [Project Board](https://github.com/users/beratcakgoz/projects/1)
 - [Milestones](https://github.com/beratcakgoz/student-information-system/milestones)
+
+## Final Release
+
+The application development, automated testing, documentation and Docker Hub publishing have been completed.
+
+Version: v1.0
+
+All 24 automated tests passed, and GitHub Actions CI successfully completed on the main branch.
+
+- [GitHub Release v1.0](https://github.com/beratcakgoz/student-information-system/releases/tag/v1.0)
+- [Docker Hub Repository](https://hub.docker.com/r/beratcakgoz/sis-project-app)
+- [Successful Main CI Run](https://github.com/beratcakgoz/student-information-system/actions/runs/49103494485)
